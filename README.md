@@ -1,4 +1,4 @@
-# TREEP_ST_Xenium
+# TRREP_ST_Xenium
 # Hands-on session for Xenium Spatial Transcriptomics
 
 1️⃣ Install conda environment, activate it and check what is installed:
